@@ -10,7 +10,7 @@
 - `_pages/includes/intro.md`、`_pages/includes/zh/intro.md`：英文、中文个人介绍。
 - `_data/news.yml`：共用新闻日期与中英文文案。按实际状态使用接收或正式发表措辞，日期取相应事件的月份。填写正式英文题名，核实官方论文或会议程序页面后可为题名添加链接。
 - `_data/service.yml`：共用期刊、会议和研讨会审稿经历，分别放在 `journals`、`conferences`、`workshops` 中，以稳定的条目 ID 为键，每项填写 `name`（全称及括号缩写，会议和研讨会不带年份）和 `url`（官网链接）。`order.en`、`order.zh-CN` 分别用 ID 列表维护两种语言的显示顺序；新增条目时须加入两份顺序列表。`_pages/includes/service.md` 将三类经历渲染为独立段落，两版统一使用 Journal / Conference / Workshop Peer Reviewer 标签（在 `_data/locales.yml` 维护），名称链接在新标签页打开，条目之间用英文逗号加空格分隔。段落使用栏目可用宽度自然换行，分区位于论文之后，双语导航与语言切换均支持 `#service`。
-- `_data/publications.yml`：共用论文题名、作者、发表信息、PDF 和解读路径，以及中英文短简介与标签。已核实的卷号和页码写入可选的 `citation`，DOI 写入 `doi`。期刊的 JCR 分区和影响因子按同版 JCR 核对；英文会议标签可补充已核实的 ICORE 评级及榜单年份。
+- `_data/publications.yml`：共用论文题名、作者、发表信息、PDF 和解读路径，以及中英文短简介与标签。解读页可通过 `citation` 和 `doi` 读取已核实的卷号、页码与 DOI。期刊的 JCR 分区和影响因子按同版 JCR 核对；英文会议标签可补充已核实的 ICORE 评级及榜单年份。
 - `_pages/research/`：独立中文解读，使用固定的 `/research/<slug>/` 链接。
 - `assets/pdf/`：论文全文 PDF。
 - `_pages/honors.md`、`_pages/zh/honors.md`：英文、中文荣誉页。新增条目时同步两份，原稿未确认的日期保留待补。
@@ -41,6 +41,8 @@
 论文 PDF 放在 `assets/pdf/`，中文稿放在 `_pages/research/`，图片放在 `images/research/<slug>/`；首页入口与两种语言的简介统一在 `_data/publications.yml` 维护，`_pages/includes/pub.md` 只负责渲染。会议论文按届次官网核对城市，在 `location.en` 和 `location.zh-CN` 分别填写英文和中文名，地点标签随首页语言切换。普通工作讲清主要问题与证据，重点工作按实际贡献深入展开。默认先本地预览，明确要求 git 或发布后再提交并验证线上页面。
 
 新增论文只添加一条数据，填写 `summary.en` 和 `summary.zh-CN`、`badges.en` 和 `badges.zh-CN`；题名、作者、年份及资源路径只维护一次。论文题名保留正式英文，已有长篇解读保留中文，两种首页均标明 `中文解读`。中文解读的返回入口和顶部导航通向中文首页；`EN` 通向英文首页，不表示该篇解读已有英文版。
+
+论文有相关报道时，在对应条目的 `coverage` 列表中填写每篇报道的 `url`、`label.en` 和 `label.zh-CN`。链接随论文资源显示，顺序以列表为准。
 
 新闻同样只添加一条数据：`date` 为共用日期，`text.en` 与 `text.zh-CN` 为对应文案。修改新闻或论文信息时同时检查两种首页；不要在英文版本中省略中文原稿的实验条件或改变数字含义。
 

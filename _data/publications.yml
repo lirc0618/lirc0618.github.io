@@ -1,4 +1,4 @@
-# Shared paper metadata with localized summaries, badges, and conference locations.
+# Shared paper metadata with localized summaries, badges, locations, and coverage links.
 - title: Printed Electronics-Based Optical Unclonable Label for Artificial Intelligence Authentication
   title_url: https://ieeexplore.ieee.org/document/11753627/
   type: journal
@@ -23,6 +23,11 @@
       面向低成本印刷电子产品的防伪，我们利用纳米银墨滴的随机融合，制造与印刷工艺兼容的光学不可克隆标签，并结合 AI 进行身份识别与未注册标签拒识。在 300 类注册标签的开放集实验中，识别准确率达到 97%，另有 200 枚未注册标签全部被拒绝；工作进一步覆盖弯折、温湿度、老化及伪造攻击测试，并实现了配合显微成像附件的手机端读取原型。
   research: /research/pe-ai-tifs/
   pdf: /assets/pdf/Printed%20Electronics%20Based%20Optical%20Unclonable%20Label%20for%20Artificial%20Intelligence%20Authentication.pdf
+  coverage:
+    - url: https://mp.weixin.qq.com/s/M5lJIvBScOEMOXsDAnZcpQ
+      label:
+        en: News Article
+        zh-CN: 媒体报道
 
 - title: "Q-OpCert: Bounded-Error Output Integrity against Instruction Skips in INT8 CMSIS-NN Convolution"
   type: conference
