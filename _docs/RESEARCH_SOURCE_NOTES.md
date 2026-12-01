@@ -111,7 +111,7 @@
 
 依据为用户放入仓库的 12 页稿件 `assets/pdf/FreshRFID_ Evidence-Aware Synchronization and Recovery for RFID Digital Twins.pdf`，原文件名 `20260046.pdf`。站点题名与作者顺序按 PDF 首页，中文解读为 `_pages/research/freshrfid.md`。录用由用户确认，新闻月份按本轮告知及[会议官网](https://csrse.c2.org.cn/)通知安排记为 2026.12。官网确认举办地为杭州，会期 12 月 12–13 日，说明论文集拟由 Springer 出版并推荐 EI 收录。论文的正式出版页、DOI 和实际 EI 收录待核实。
 
-用户要求在双语论文条目中标注 EI。标签按[主办方征文通知](https://www.c2.org.cn/h-nd-3466.html)所述标为「EI（推荐收录）」和「EI (recommended for indexing)」。2026-12-01 在 [ICORE 官方数据库](https://portal.core.edu.au/conf-ranks/?by=all&search=CSRSE&source=all)按缩写 `CSRSE` 和名称片段 `Complex Systems Reliability` 查询，均无对应条目。另查 ICORE 2026 的 `Reliability` 条目，未发现该会议。
+按用户确认的首页格式，双语论文条目的标签均显示 `EI`。论文集推荐收录的安排见[主办方征文通知](https://www.c2.org.cn/h-nd-3466.html)。2026-12-01 在 [ICORE 官方数据库](https://portal.core.edu.au/conf-ranks/?by=all&search=CSRSE&source=all)按缩写 `CSRSE` 和名称片段 `Complex Systems Reliability` 查询，均无对应条目。另查 ICORE 2026 的 `Reliability` 条目，未发现该会议。
 
 - 第 3 节、图 1 将选择性上传、断连回放和持久交付分开评估。原论文图 1 从 PDF 第 3 页矢量内容裁切生成 1424 × 864 PNG，保留 (a)–(c) 三个子图。上传使用窗口关闭时间和真实序列化字节数，未获字节额度的摘要不改变云端状态。Entropy 相对 ChangeOnly 增加相邻边缘状态变化和置信度约束的熵触发，整套策略的差异不能单独归因于熵。
 - 第 3.3 节、4.1 节及表 1：同步 TV 是云端与最新已关闭边缘分布之间的时间加权总变差，云端未知计为 1。五秒违规率覆盖云端未知和观测年龄超过五秒的对象时间。地板数据含六名参与者、十段记录，按参与者分折。验证集参数受五秒违规与未知时间比例均不超过 5% 的诊断条件约束。2 秒／75% 条件下，Entropy 相对 ChangeOnly 将 TV 从 0.02203 降至 0.01404（−36.3%），流量从 117.79 降至 89.66 B/s（−23.9%）；1 秒／50% 的 TV 降 27.7%，但流量从 91.15 增至 94.33 B/s；2 秒／50% 在相同时效约束下无 TV 收益，不与该配置无约束选参的 0.02308 TV 和 21.34% 五秒违规率混用。

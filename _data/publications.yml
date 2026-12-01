@@ -114,8 +114,8 @@
     zh-CN: 杭州
   authors: "**Renchao Li**, Aijiao Cui, and Xiaoni Liang"
   badges:
-    en: ["EI (recommended for indexing)"]
-    zh-CN: ["EI（推荐收录）"]
+    en: ["EI"]
+    zh-CN: ["EI"]
   summary:
     en: >-
       RFID digital twins need to track how recently an object was observed and
