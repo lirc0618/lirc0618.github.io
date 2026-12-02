@@ -1,4 +1,10 @@
 # Use the month of the stated event and link paper titles to verified official records.
+- date: "2026.12"
+  text:
+    en: >-
+      Our paper "FreshRFID: Evidence-Aware Synchronization and Recovery for RFID Digital Twins" has been accepted by **CSRSE 2026**.
+    zh-CN: >-
+      我们的论文《FreshRFID: Evidence-Aware Synchronization and Recovery for RFID Digital Twins》获 **CSRSE 2026** 接收。
 - date: "2026.11"
   text:
     en: >-

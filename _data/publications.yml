@@ -106,6 +106,32 @@
   pdf: /assets/pdf/Device-wise%20Conformal%20False-Alarm%20Calibration%20for%20Federated%20IoT%20Intrusion%20Detection.pdf
   slide: /assets/slides/Device-wise%20Conformal%20False-Alarm%20Calibration%20for%20Federated%20IoT%20Intrusion%20Detection.pdf
 
+- title: "FreshRFID: Evidence-Aware Synchronization and Recovery for RFID Digital Twins"
+  type: conference
+  venue: CSRSE 2026
+  location:
+    en: Hangzhou
+    zh-CN: 杭州
+  authors: "**Renchao Li**, Aijiao Cui, and Xiaoni Liang"
+  badges:
+    en: ["EI"]
+    zh-CN: ["EI"]
+  summary:
+    en: >-
+      RFID digital twins need to track how recently an object was observed and
+      decide what to upload when bandwidth is limited. FreshRFID packages reads
+      into timestamped evidence summaries and evaluates upload rules under common
+      byte budgets. On the floor-sensing dataset, at a 2 s window and a 75% byte cap,
+      the Entropy policy reduced time-integrated synchronization error by 36.3%
+      and traffic by 23.9% compared with ChangeOnly. On the library inventory
+      traces, missed observations limited freshness even with immediate, unlimited
+      uploads. The study also quantifies the cost of retaining state changes during
+      outage recovery.
+    zh-CN: >-
+      RFID 数字孪生需要知道对象上次何时被读到，并在带宽有限时决定哪些观测值得上传。FreshRFID 将读数整理为带时间的证据摘要，在同一字节预算下比较上传策略。地板感知实验中，采用 2 秒窗口和 75% 字节上限时，熵触发策略较 ChangeOnly 降低 36.3% 的时间累计同步误差，并少传 23.9% 的字节。图书盘点轨迹中，即时全量上传仍受观测频率限制。工作也量化了断连恢复时保留状态变化所需的传输代价。
+  research: /research/freshrfid/
+  pdf: /assets/pdf/FreshRFID_%20Evidence-Aware%20Synchronization%20and%20Recovery%20for%20RFID%20Digital%20Twins.pdf
+
 - title: Inferring Transition Conditions from Scan Traces of One-Hot Controllers
   type: conference
   venue: AI3T 2026
