@@ -21,16 +21,19 @@
 
 {% capture resources -%}
 {% if paper.research -%}
-<a href="{{ paper.research | relative_url }}" target="_self" lang="{{ locale.reading_lang }}" hreflang="zh-CN">{{ locale.reading }} →</a>{% if paper.pdf %} · {% endif %}
+<a href="{{ paper.research | relative_url }}" target="_self" lang="{{ locale.reading_lang }}" hreflang="zh-CN">{{ locale.reading }} →</a>{% if paper.pdf or paper.supplementary %} · {% endif %}
 {%- endif -%}
 {% if paper.pdf -%}
 [{{ pdf_label }}]({{ paper.pdf | relative_url }})
 {%- endif -%}
-{% if paper.research or paper.pdf -%}
+{% if paper.supplementary -%}
+{% if paper.pdf %} · {% endif %}[{{ locale.supplementary }}]({{ paper.supplementary | relative_url }})
+{%- endif -%}
+{% if paper.research or paper.pdf or paper.supplementary -%}
 {% if paper.slide %} →· <a href="{{ paper.slide | relative_url }}" target="_blank" rel="noopener">{{ locale.slides }}</a>{% endif %}
 {%- endif -%}
 {% for report in paper.coverage -%}
-{% if paper.research or paper.pdf or forloop.index > 1 %} → {% endif %}<a href="{{ report.url | escape }}" target="_blank" rel="noopener">{{ report.label[page.lang] | escape }}</a>
+{% if paper.research or paper.pdf or paper.supplementary or forloop.index > 1 %} → {% endif %}<a href="{{ report.url | escape }}" target="_blank" rel="noopener">{{ report.label[page.lang] | escape }}</a>
 {%- endfor -%}
 {%- endcapture %}
 {% if resources != empty %}

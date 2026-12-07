@@ -15,7 +15,8 @@ author_profile: true
 
 # 指令被跳过时，如何约束 INT8 卷积的输出误差？
 
-<p class="research-meta">DATE 2027 · <a href="{{ '/assets/pdf/Q-OpCert_Bounded-Error%20Output%20Integrity%20against%20Instruction%20Skips%20in%20INT8%20CMSIS-NN%20Convolution.pdf' | relative_url }}">论文 PDF</a></p>
+{% assign paper = site.data.publications | where: 'research', page.permalink | first %}
+<p class="research-meta">{{ paper.venue }} · <a href="{{ paper.pdf | relative_url }}">论文 PDF</a></p>
 
 微控制器上的神经网络推理常用 INT8 卷积来节省时间和内存。CMSIS-NN 把乘加、重定量化和写回组织成紧凑的指令序列。一次指令跳过就可能让卷积少累加一项，或让本次结果留在寄存器里、输出缓冲区仍保留旧值。程序有时会继续运行，下一层也可能照常读入这份错误的输出。
 
@@ -76,7 +77,7 @@ Q-OpCert 在卷积内核的三个阶段加上软件检查。先用通道校验�
 <p class="research-source">对应论文：Q-OpCert: Bounded-Error Output Integrity against Instruction Skips in INT8 CMSIS-NN Convolution<br>
 作者：Renchao Li, Hao Lu, Zhaoxuan Dong, and Aijiao Cui</p>
 
-[阅读原论文 PDF]({{ '/assets/pdf/Q-OpCert_Bounded-Error%20Output%20Integrity%20against%20Instruction%20Skips%20in%20INT8%20CMSIS-NN%20Convolution.pdf' | relative_url }}) · <a href="{{ '/zh/#publications' | relative_url }}" target="_self">返回论文列表 ↑</a>
+[阅读原论文 PDF]({{ paper.pdf | relative_url }}) · <a href="{{ '/zh/#publications' | relative_url }}" target="_self">返回论文列表 ↑</a>
 
 </div>
 

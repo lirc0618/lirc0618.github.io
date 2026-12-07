@@ -9,10 +9,11 @@
 | 工作 | PDF | 中文稿 |
 | --- | --- | --- |
 | AsianHOST 2023 | [原文](../assets/pdf/A%20Lightweight%20Authentication%20Scheme%20with%20PE-Based%20Unclonable%20Label.pdf) | [解读](../_pages/research/pe-oul-2023.md) |
-| TIFS | [原文](../assets/pdf/Printed%20Electronics%20Based%20Optical%20Unclonable%20Label%20for%20Artificial%20Intelligence%20Authentication.pdf) | [解读](../_pages/research/pe-ai-tifs.md) |
+| TIFS | [原文](../assets/pdf/Printed%20Electronics%20Based%20Optical%20Unclonable%20Label%20for%20Artificial%20Intelligence%20Authentication.pdf) · [补充材料](../assets/pdf/pe-ai-tifs-supplementary-information.pdf) | [解读](../_pages/research/pe-ai-tifs.md) |
 | EMPUF | [原文](../assets/pdf/EMPUF_%20A%20Leakage-Controlled%20Pre-Fabrication%20Benchmark%20for%20PCB%20Spectral%20Fingerprints.pdf) | [解读](../_pages/research/empuf.md) |
 | Device-wise calibration | [原文](../assets/pdf/Device-wise%20Conformal%20False-Alarm%20Calibration%20for%20Federated%20IoT%20Intrusion%20Detection.pdf) | [解读](../_pages/research/device-wise-calibration.md) |
 | Q-OpCert | [原文](../assets/pdf/Q-OpCert_Bounded-Error%20Output%20Integrity%20against%20Instruction%20Skips%20in%20INT8%20CMSIS-NN%20Convolution.pdf) | [解读](../_pages/research/q-opcert.md) |
+| FreshRFID | [原文](../assets/pdf/FreshRFID_%20Evidence-Aware%20Synchronization%20and%20Recovery%20for%20RFID%20Digital%20Twins.pdf) | [解读](../_pages/research/freshrfid.md) |
 
 ## AsianHOST 2023
 
@@ -34,7 +35,7 @@
 
 核心叙事：将随机融合标签、AI 开放集认证、可靠性与具体伪造实验连接成更完整的认证研究，按重点工作深入讲解。
 
-- 站内 PDF 是原有稿件版本，首页仍有稿件编号与 DOI 占位符。2026-11-14 已核实并链接 [IEEE Xplore 正式文献页](https://ieeexplore.ieee.org/document/11753627/)，当时沿用原有标题、列表年份和录用新闻。
+- 2026-12-07，站内 PDF 已在本地替换为用户提供的 IEEE 正式排版版（15 页），补充材料另附独立 PDF（1 页）。此前站内文件为含稿件编号和 DOI 占位符的原稿；[IEEE Xplore 正式文献页](https://ieeexplore.ieee.org/document/11753627/)已于 2026-11-14 核实并接入。
 - 2026-11-24 核实正式书目：*Printed Electronics-Based Optical Unclonable Label for Artificial Intelligence Authentication*，IEEE Transactions on Information Forensics and Security，vol. 21，pp. 9723–9737，2026，DOI `10.1109/TIFS.2026.3746874`。IEEE Xplore 记录发表日期为 2026-10-26。双语 Publications 与中文解读使用正式书目，双语 News 使用正式发表措辞和 `2026.10`。期刊为 JCR Q1，影响因子为 8.7（2026 年发布的 JCR，2025 年数据）。[Crossref 书目](https://api.crossref.org/works/10.1109/TIFS.2026.3746874) · [IEEE 刊名录](https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf)。
 - 300 是主要注册实验的实体标签/身份类别数；六类实验的 6,000 是采集及增强后的图像数据量，并非 6,000 枚实体标签。
 - 99.3% 对应 300 类识别测试；加入开放集判定后的已注册标签准确率为 97%，独立 200 枚未注册标签 TRR 为 100%。不同任务不合并。
@@ -102,6 +103,8 @@
 
 依据为用户放入仓库的 6 页匿名稿。会议、录用状态和作者顺序来自用户确认，CCF-B 与 [CCF 目录](https://www.ccf.org.cn/Academic_Evaluation/ARCH_DCP_SS/) 一致。新闻月份根据本轮告知记为 2026.11，[会议官网](https://www.date-conference.com/call-for-papers) 的常规论文通知月份相同。正式论文页待核实。
 
+2026-12-07，站内 PDF 已在本地替换为用户提供的 7 页 camera-ready 终稿，作者信息已出现在 PDF 首页。
+
 - 原论文第 III 节及图 1 覆盖乘加校验、独立重定量化、写回和指针检查，以及双路异常状态。图 1 从 PDF 第 2 页原图裁切为 1270 × 545 PNG。
 - 两 LSB 界由参考计算与无故障精确结果最多相差一 LSB、比较允许一 LSB 偏差得出，依赖论文的重定量化算术域以及参考计算和比较正常执行。板上实验作为单独的实证结果呈现。
 - 表 5 统计三种 Cortex-M33 卷积配置，每种枚举 657 个位置，总计 1,971 个配置与位置的组合、229,525 条试验记录，静默超界为零。171 份固件无试验记录、9 份提前终止，另列为可用性结果。14,256 次接受的非零误差均为一或两个 LSB。覆盖范围限于所枚举的二进制与静态单指令跳过。
@@ -110,6 +113,8 @@
 ## CSRSE 2026：FreshRFID（2026-12-01 新增）
 
 依据为用户放入仓库的 12 页稿件 `assets/pdf/FreshRFID_ Evidence-Aware Synchronization and Recovery for RFID Digital Twins.pdf`，原文件名 `20260046.pdf`。站点题名与作者顺序按 PDF 首页，中文解读为 `_pages/research/freshrfid.md`。录用由用户确认，新闻月份按本轮告知及[会议官网](https://csrse.c2.org.cn/)通知安排记为 2026.12。官网确认举办地为杭州，会期 12 月 12–13 日，说明论文集拟由 Springer 出版并推荐 EI 收录。论文的正式出版页、DOI 和实际 EI 收录待核实。
+
+2026-12-07，站内 PDF 已在本地替换为用户提供的新版 `20260046.pdf` 终稿（12 页）。
 
 按用户确认的首页格式，双语论文条目的标签均显示 `EI`。论文集推荐收录的安排见[主办方征文通知](https://www.c2.org.cn/h-nd-3466.html)。2026-12-01 在 [ICORE 官方数据库](https://portal.core.edu.au/conf-ranks/?by=all&search=CSRSE&source=all)按缩写 `CSRSE` 和名称片段 `Complex Systems Reliability` 查询，均无对应条目。另查 ICORE 2026 的 `Reliability` 条目，未发现该会议。
 

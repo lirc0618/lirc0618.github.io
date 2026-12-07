@@ -22,7 +22,8 @@
     zh-CN: >-
       面向低成本印刷电子产品的防伪，我们利用纳米银墨滴的随机融合，制造与印刷工艺兼容的光学不可克隆标签，并结合 AI 进行身份识别与未注册标签拒识。在 300 类注册标签的开放集实验中，识别准确率达到 97%，另有 200 枚未注册标签全部被拒绝；工作进一步覆盖弯折、温湿度、老化及伪造攻击测试，并实现了配合显微成像附件的手机端读取原型。
   research: /research/pe-ai-tifs/
-  pdf: /assets/pdf/Printed%20Electronics%20Based%20Optical%20Unclonable%20Label%20for%20Artificial%20Intelligence%20Authentication.pdf
+  pdf: /assets/pdf/Printed%20Electronics%20Based%20Optical%20Unclonable%20Label%20for%20Artificial%20Intelligence%20Authentication.pdf?v=20261207
+  supplementary: /assets/pdf/pe-ai-tifs-supplementary-information.pdf
   coverage:
     - url: https://mp.weixin.qq.com/s/M5lJIvBScOEMOXsDAnZcpQ
       label:
@@ -52,7 +53,7 @@
     zh-CN: >-
       在微控制器上运行 INT8 卷积时，指令跳过可能在不触发异常的情况下改变输出。Q-OpCert 为 CMSIS-NN 卷积内核加入通道校验和与独立的重定量化检查，分别核验乘加累积与重定量化结果，并检查输出是否写入预期地址。在三种 Cortex-M33 卷积配置中，研究枚举了 1,971 个指令位置，记录了 229,525 次静态指令跳过试验，没有一次接受误差超过两个量化刻度（LSB）的输出。
   research: /research/q-opcert/
-  pdf: /assets/pdf/Q-OpCert_Bounded-Error%20Output%20Integrity%20against%20Instruction%20Skips%20in%20INT8%20CMSIS-NN%20Convolution.pdf
+  pdf: /assets/pdf/Q-OpCert_Bounded-Error%20Output%20Integrity%20against%20Instruction%20Skips%20in%20INT8%20CMSIS-NN%20Convolution.pdf?v=20261207
 
 - title: "EMPUF: A Leakage-Controlled Pre-Fabrication Benchmark for PCB Spectral Fingerprints"
   type: conference
@@ -130,7 +131,7 @@
     zh-CN: >-
       RFID 数字孪生需要知道对象上次何时被读到，并在带宽有限时决定哪些观测值得上传。FreshRFID 将读数整理为带时间的证据摘要，在同一字节预算下比较上传策略。地板感知实验中，采用 2 秒窗口和 75% 字节上限时，熵触发策略较 ChangeOnly 降低 36.3% 的时间累计同步误差，并少传 23.9% 的字节。图书盘点轨迹中，即时全量上传仍受观测频率限制。工作也量化了断连恢复时保留状态变化所需的传输代价。
   research: /research/freshrfid/
-  pdf: /assets/pdf/FreshRFID_%20Evidence-Aware%20Synchronization%20and%20Recovery%20for%20RFID%20Digital%20Twins.pdf
+  pdf: /assets/pdf/FreshRFID_%20Evidence-Aware%20Synchronization%20and%20Recovery%20for%20RFID%20Digital%20Twins.pdf?v=20261207
 
 - title: Inferring Transition Conditions from Scan Traces of One-Hot Controllers
   type: conference
@@ -198,6 +199,26 @@
   slide: /assets/slides/A%20Lightweight%20Authentication%20Scheme%20with%20PE-Based%20Optical%20Unclonable%20Label.pdf
 
 # ---- Posters (会议海报) ----
+- title: Data-Dependent Workloads and Scene Leakage in FPGA Point-Cloud Compression
+  type: poster
+  venue: DCC 2027
+  authors: "Hao Lu, **Renchao Li**, Junhao Zhang, Zhaoxuan Dong, Xiangyu Wang, and Aijiao Cui"
+  badges:
+    en: ["Poster"]
+    zh-CN: ["海报"]
+  summary:
+    en: >-
+      Scene structure affects the workload of LiDAR point-cloud compression.
+      We implemented G-PCC octree geometry coding on an FPGA and measured
+      board-level power while compressing 300 KITTI frames from 12 drives. In
+      leave-one-drive-out tests, power traces yielded 83% balanced accuracy in
+      scene classification at natural point counts and 89% at a fixed 6,000
+      points per frame, showing that scene information remained detectable
+      when point count was held constant.
+    zh-CN: >-
+      不同场景的点云结构会改变压缩时的计算负载。我们在 FPGA 上实现了 G-PCC 八叉树几何编码，并测量了压缩 KITTI 数据集 12 段驾驶序列中 300 帧点云时的板级功耗。每轮留出一段驾驶序列进行测试时，从功耗轨迹辨别场景类别的平衡准确率在原始点数下为 83%，在每帧固定为 6,000 个点时为 89%。这表明即使控制点数，功耗仍会透露场景类别。
+  pdf: /assets/poster/dcc-2027-fpga-point-cloud-compression.pdf
+
 - title: "TrustGate: Stateful Runtime Authorization for Embodied AI Action Streams"
   type: poster
   venue: 3rd Greater Bay Area AI for Science PhD Forum
@@ -235,6 +256,6 @@
 #       一到两句英文说明。
 #     zh-CN: >-
 #       一到两句中文说明。
-#   pdf: /assets/posters/文件名.pdf      # 可选：海报 PDF
+#   pdf: /assets/poster/文件名.pdf       # 可选：海报 PDF
 #   slide: /assets/slides/文件名.pdf     # 可选：幻灯片
 #   research: /research/xxx/             # 可选：关联的中文解读页
