@@ -217,7 +217,7 @@
       when point count was held constant.
     zh-CN: >-
       不同场景的点云结构会改变压缩时的计算负载。我们在 FPGA 上实现了 G-PCC 八叉树几何编码，并测量了压缩 KITTI 数据集 12 段驾驶序列中 300 帧点云时的板级功耗。每轮留出一段驾驶序列进行测试时，从功耗轨迹辨别场景类别的平衡准确率在原始点数下为 83%，在每帧固定为 6,000 个点时为 89%。这表明即使控制点数，功耗仍会透露场景类别。
-  pdf: /assets/poster/dcc-2027-fpga-point-cloud-compression.pdf
+  pdf: /assets/poster/Data-Dependent%20Workloads%20and%20Scene%20Leakage%20in%20FPGA%20Point-Cloud%20Compression.pdf
 
 - title: "TrustGate: Stateful Runtime Authorization for Embodied AI Action Streams"
   type: poster
