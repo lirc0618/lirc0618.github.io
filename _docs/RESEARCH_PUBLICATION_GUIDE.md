@@ -28,9 +28,9 @@
 
 ## 论文新闻维护更新（2026-12-07）
 
-海报录用放入首页 Posters / 会议海报分组，在 `_data/publications.yml` 中使用 `type: poster`。PDF 放入 `assets/poster/`，下载入口统一显示 POSTER / 海报。录用新闻写明海报展示。
+海报录用放入首页 Posters / 会议海报分组，在 `_data/publications.yml` 中使用 `type: poster`。PDF 放入 `assets/poster/`，下载入口统一显示 POSTER / 海报。
 
-录用新闻使用 “Our work \"正式英文题名\" has been accepted by … / 我们的工作《正式英文题名》获……接收”。正式发表新闻使用 “Our work \"正式英文题名\" was published in … / 我们的工作《正式英文题名》已发表于……”。日期对应新闻所述事件。两种语言的会议和期刊名称均链接到对应官网，会议优先使用相应届次的官网。题名可链接到已核实的出版社论文页或会议官方程序中的对应条目。Publications 的正式论文入口沿用 `title_url` 字段，保留原有 PDF 与中文解读链接。
+会议录用新闻按已确认的类别使用措辞。常规论文用 “Our work \"正式英文题名\" has been accepted as a regular paper at … / 我们的工作《正式英文题名》获……常规论文录用”。海报用 “Our work \"正式英文题名\" has been accepted as a poster at … / 我们的工作《正式英文题名》获……海报录用”。期刊正式发表新闻使用 “Our work \"正式英文题名\" was published in … / 我们的工作《正式英文题名》已发表于……”。日期对应新闻所述事件。两种语言的会议和期刊名称均链接到对应官网，会议优先使用相应届次的官网。题名可链接到已核实的出版社论文页或会议官方程序中的对应条目。Publications 的正式论文入口沿用 `title_url` 字段，保留原有 PDF 与中文解读链接。
 
 论文相关报道在 `_data/publications.yml` 的对应条目下使用可选的 `coverage` 列表。每条填写报道原文 `url` 以及 `label.en`、`label.zh-CN`。链接接在该论文的解读、PDF 等资源后，两种语言使用同一个报道地址。多篇报道按列表顺序显示，未提供报道时省略该字段。
 
