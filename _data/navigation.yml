@@ -12,6 +12,9 @@ main:
   - title: "Academic Service"
     url: "/#service"
 
+  - title: "Academic Activities"
+    url: "/#activities"
+
   - title: "Honors and Awards"
     url: "/#honors"
 
@@ -30,6 +33,9 @@ zh-CN:
 
   - title: "学术服务"
     url: "/zh/#service"
+
+  - title: "学术活动"
+    url: "/zh/#activities"
 
   - title: "荣誉与奖励"
     url: "/zh/#honors"

@@ -10,6 +10,7 @@
 - `_pages/includes/intro.md`、`_pages/includes/zh/intro.md`：英文、中文个人介绍。
 - `_data/news.yml`：共用新闻日期与中英文文案，分别以 “Our work” 和“我们的工作”起句。按实际状态使用接收或正式发表措辞，日期取相应事件的月份。会议和期刊名称链接到对应官网，正式英文题名可链接到经核实的论文页或会议程序中的对应条目。
 - `_data/service.yml`：共用期刊、会议和研讨会审稿经历，分别放在 `journals`、`conferences`、`workshops` 中，以稳定的条目 ID 为键，每项填写 `name`（全称及括号缩写，会议和研讨会不带年份）和 `url`（官网链接）。`order.en`、`order.zh-CN` 分别用 ID 列表维护两种语言的显示顺序；新增条目时须加入两份顺序列表。`_pages/includes/service.md` 将三类经历渲染为独立段落，两版统一使用 Journal / Conference / Workshop Peer Reviewer 标签（在 `_data/locales.yml` 维护），名称链接在新标签页打开，条目之间用英文逗号加空格分隔。段落使用栏目可用宽度自然换行，分区位于论文之后，双语导航与语言切换均支持 `#service`。
+- `_data/activities.yml` 维护中英文活动页（`/activities/`、`/zh/activities/`）的学术活动。填写 `start` 和可选的 `end`（带引号的 `YYYY-MM-DD`），以及 `title.en`、`title.zh-CN`。活动按开始日期从新到旧排序，学院 `school` 或参与角色 `role` 与地点 `location` 在标题下方显示为双语标签。所有材料直接放在 `assets/activities/`，用学校或会议简称、年份和材料类型命名。邀请函路径填入 `invitation`，点击活动标题可在新标签页打开。现场照片填入 `photos` 列表，每张填写 `src`、按显示方向的 `width` 和 `height`，以及双语 `alt`。
 - `_data/publications.yml`：共用论文题名、作者、发表信息、PDF 和解读路径，以及中英文短简介与标签。解读页可通过 `citation` 和 `doi` 读取已核实的卷号、页码与 DOI。期刊的 JCR 分区和影响因子按同版 JCR 核对；英文会议标签可补充已核实的 ICORE 评级及榜单年份。
 - `_pages/research/`：独立中文解读，使用固定的 `/research/<slug>/` 链接。
 - `assets/pdf/`：论文全文 PDF。
@@ -28,7 +29,7 @@
 
 ## 首页改版（2026-11-05）
 
-首页采用编辑式视觉：Newsreader 衬线标题、Inter 正文、暖白底与深青色强调色。`_includes/home-hero.html` 渲染首屏（姓名、研究简介、邮箱/Scholar/ORCID/GitHub 按钮与头像），`_includes/home-sidebar.html` 渲染左侧“研究方向 / 联系方式”。六个分区（关于我、新闻、论文、学术服务、荣誉、教育）由 `_includes/academic-home.html` 统一编号，中英文共用，标题文字在 `_data/locales.yml`。首页荣誉栏分别链接到 `/honors/` 和 `/zh/honors/`。`_pages/includes/` 为局部模板，已在 `_config.yml` 排除，不再单独输出为页面。
+首页采用编辑式视觉：Newsreader 衬线标题、Inter 正文、暖白底与深青色强调色。`_includes/home-hero.html` 渲染首屏（姓名、研究简介、邮箱/Scholar/ORCID/GitHub 按钮与头像），`_includes/home-sidebar.html` 渲染左侧“研究方向 / 联系方式”。七个分区（关于我、新闻、论文、学术服务、学术活动、荣誉、教育）由 `_includes/academic-home.html` 按顺序呈现，中英文共用，标题文字在 `_data/locales.yml`。首页 05 学术活动仅展示介绍和活动页入口，导航与语言切换均支持 `#activities`。英文 `_pages/activities.md` 与中文 `_pages/zh/activities.md` 共用时间轴模板，活动页可直接切换语言。首页荣誉栏分别链接到 `/honors/` 和 `/zh/honors/`。`_pages/includes/` 为局部模板，已在 `_config.yml` 排除，不再单独输出为页面。
 
 ## 新增论文与中文解读
 

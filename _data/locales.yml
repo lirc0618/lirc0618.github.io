@@ -18,6 +18,11 @@ en:
   poster_file: POSTER
   news: News
   service: Academic Service
+  activities: Academic Activities
+  activities_path: /activities/
+  activities_intro: Conference presentations, young scholar forums, and event photos.
+  activities_more: View all activities
+  activity_invitation: Invitation Letter
   journal_reviewer: Journal Peer Reviewer
   conference_reviewer: Conference Peer Reviewer
   workshop_reviewer: Workshop Peer Reviewer
@@ -63,6 +68,11 @@ zh-CN:
   poster_file: 海报
   news: 近期动态
   service: 学术服务
+  activities: 学术活动
+  activities_path: /zh/activities/
+  activities_intro: 学术会议、青年学者论坛与现场照片。
+  activities_more: 查看全部学术活动
+  activity_invitation: 邀请函
   journal_reviewer: Journal Peer Reviewer
   conference_reviewer: Conference Peer Reviewer
   workshop_reviewer: Workshop Peer Reviewer

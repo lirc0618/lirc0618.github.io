@@ -1,0 +1,75 @@
+- start: "2026-12-18"
+  end: "2026-12-20"
+  title:
+    en: "2026 International Young Scholars Forum of Hefei University of Technology"
+    zh-CN: "合肥工业大学2026年国际青年学者论坛"
+  school:
+    en: "School of Microelectronics"
+    zh-CN: "微电子学院"
+  location:
+    en: "Hefei"
+    zh-CN: "合肥"
+  # Open the full image in its own tab so the invitation text can be zoomed.
+  invitation: /assets/activities/hfut-2026-invitation.jpg?view=full
+
+- start: "2026-11-26"
+  end: "2026-11-27"
+  title:
+    en: "The 14th International Young Scholars Forum of Sichuan University"
+    zh-CN: "四川大学第十四届全球青年学者论坛"
+  school:
+    en: "College of Electrical Engineering"
+    zh-CN: "电气工程学院"
+  location:
+    en: "Chengdu"
+    zh-CN: "成都"
+  invitation: /assets/activities/scu-2026-invitation.pdf
+  photos:
+    - src: /assets/activities/scu-2026-photo.jpg
+      width: 4000
+      height: 2667
+      alt:
+        en: "Holding a Sichuan University sign in front of the forum backdrop"
+        zh-CN: "手持四川大学标牌在论坛背景板前留影"
+
+- start: "2026-11-16"
+  end: "2026-11-20"
+  title:
+    en: "The 23rd Pacific Rim International Conference on Artificial Intelligence (PRICAI 2026)"
+    zh-CN: "第23届环太平洋国际人工智能学术会议（PRICAI 2026）"
+  location:
+    en: "Guangzhou"
+    zh-CN: "广州"
+  photos:
+    - src: /assets/activities/pricai-2026-backdrop.jpg
+      width: 3995
+      height: 2663
+      alt:
+        en: "Standing in front of the PRICAI 2026 conference backdrop"
+        zh-CN: "在 PRICAI 2026 会议背景板前留影"
+    - src: /assets/activities/pricai-2026-photo.jpg
+      width: 4284
+      height: 5712
+      alt:
+        en: "Speaking at the lectern at PRICAI 2026"
+        zh-CN: "在 PRICAI 2026 会场讲台前发言"
+
+- start: "2026-10-29"
+  end: "2026-10-30"
+  title:
+    en: "The 11th Qilu Youth Forum of Shandong University"
+    zh-CN: "山东大学第十一届齐鲁青年论坛"
+  school:
+    en: "School of Software"
+    zh-CN: "软件学院"
+  location:
+    en: "Jinan"
+    zh-CN: "济南"
+  invitation: /assets/activities/sdu-2026-invitation.pdf
+  photos:
+    - src: /assets/activities/sdu-2026-photo.jpg
+      width: 3024
+      height: 4032
+      alt:
+        en: "Wearing a guest badge in front of the Qilu Youth Forum backdrop"
+        zh-CN: "佩戴嘉宾证在齐鲁青年论坛背景板前留影"

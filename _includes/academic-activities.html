@@ -1,0 +1,55 @@
+{% assign locale = site.data.locales[page.lang] %}
+{% assign activities = site.data.activities | sort: "start" | reverse %}
+<section class="academic-section activities-section" id="activities">
+  <h1 class="section-title">{{ locale.activities }}</h1>
+  <div class="section-body">
+    <ol class="activity-list" role="list">
+      {% for activity in activities %}
+        {% assign title = activity.title[page.lang] %}
+        {% assign label = activity.school[page.lang] | default: activity.role[page.lang] %}
+        {% assign location = activity.location[page.lang] %}
+        <li>
+          <div class="activity-date">
+            <time datetime="{{ activity.start }}">{{ activity.start | date: "%Y.%m.%d" }}</time>
+            {%- if activity.end and activity.end != activity.start -%}
+              {%- assign start_year = activity.start | date: "%Y" -%}
+              {%- assign end_year = activity.end | date: "%Y" -%}
+              {%- assign end_format = "%m.%d" -%}
+              {%- if start_year != end_year -%}
+                {%- assign end_format = "%Y.%m.%d" -%}
+              {%- endif -%}
+              –<time datetime="{{ activity.end }}">{{ activity.end | date: end_format }}</time>
+            {%- endif %}
+          </div>
+          <div class="activity-details">
+            <strong>
+              {%- if activity.invitation -%}
+                <a href="{{ activity.invitation | relative_url | escape }}" target="_blank" rel="noopener"
+                   aria-label="{{ title | escape }} · {{ locale.activity_invitation | escape }}"
+                   title="{{ locale.activity_invitation | escape }}">{{ title | escape }}</a>
+              {%- else -%}
+                {{ title | escape }}
+              {%- endif -%}
+            </strong>
+            {% if label or location %}
+              <div class="activity-labels">
+                {% if label %}<span class="activity-label">{{ label | escape }}</span>{% endif %}
+                {% if location %}<span class="activity-label">{{ location | escape }}</span>{% endif %}
+              </div>
+            {% endif %}
+            {% if activity.photos and activity.photos.size > 0 %}
+              <div class="activity-photos">
+                {% for photo in activity.photos %}
+                  <img class="activity-photo" src="{{ photo.src | relative_url | escape }}"
+                       alt="{{ photo.alt[page.lang] | default: title | escape }}"
+                       {% if photo.width and photo.height %}width="{{ photo.width }}" height="{{ photo.height }}"{% endif %}
+                       loading="lazy" decoding="async">
+                {% endfor %}
+              </div>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

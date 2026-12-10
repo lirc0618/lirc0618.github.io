@@ -32,11 +32,19 @@
     </div>
   </section>
 
+  <section class="academic-section activities-section" id="activities">
+    <h2 class="section-title">{{ locale.activities }}</h2>
+    <div class="section-body">
+      <p class="section-teaser">{{ locale.activities_intro }}</p>
+      <a class="section-more" href="{{ locale.activities_path | relative_url }}" target="_self">{{ locale.activities_more }} →</a>
+    </div>
+  </section>
+
   <section class="academic-section honors-section" id="honors">
     <h2 class="section-title">{{ locale.honors_title }}</h2>
     <div class="section-body">
-      <p class="honors-teaser">{{ locale.honors_intro }}</p>
-      <a class="honors-more" href="{{ locale.home }}honors/" target="_self">{{ locale.honors_more }} →</a>
+      <p class="section-teaser">{{ locale.honors_intro }}</p>
+      <a class="section-more" href="{{ locale.home }}honors/" target="_self">{{ locale.honors_more }} →</a>
     </div>
   </section>
 

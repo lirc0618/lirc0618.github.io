@@ -13,9 +13,16 @@
         <ul class="hidden-links hidden"></ul>
       </nav>
       <nav class="language-switch" aria-label="{{ locale.language_label }}"{% if page.homepage %} data-homepage{% endif %}>
-        <a href="{{ '/zh/' | relative_url }}{% if page.research_article %}#publications{% endif %}" data-home="{{ '/zh/' | relative_url }}" target="_self" lang="zh-CN" hreflang="zh-CN"{% if page.research_article %} aria-label="中文首页"{% endif %}{% if language == 'zh-CN' and page.homepage %} aria-current="page"{% endif %}>中文</a>
+        {% assign zh_destination = '/zh/' %}
+        {% assign en_destination = '/' %}
+        {% if page.activities_page %}
+          {% assign zh_destination = site.data.locales['zh-CN'].activities_path %}
+          {% assign en_destination = site.data.locales.en.activities_path %}
+        {% endif %}
+        {% if page.homepage or page.activities_page %}{% assign localized_page = true %}{% endif %}
+        <a href="{{ zh_destination | relative_url }}{% if page.research_article %}#publications{% endif %}" data-home="{{ '/zh/' | relative_url }}" target="_self" lang="zh-CN" hreflang="zh-CN"{% if page.research_article %} aria-label="中文首页"{% endif %}{% if language == 'zh-CN' and localized_page %} aria-current="page"{% endif %}>中文</a>
         <span aria-hidden="true">|</span>
-        <a href="{{ '/' | relative_url }}{% if page.research_article %}#publications{% endif %}" data-home="{{ '/' | relative_url }}" target="_self" lang="en" hreflang="en"{% if page.research_article %} aria-label="English homepage"{% endif %}{% if language == 'en' and page.homepage %} aria-current="page"{% endif %}>EN</a>
+        <a href="{{ en_destination | relative_url }}{% if page.research_article %}#publications{% endif %}" data-home="{{ '/' | relative_url }}" target="_self" lang="en" hreflang="en"{% if page.research_article %} aria-label="English homepage"{% endif %}{% if language == 'en' and localized_page %} aria-current="page"{% endif %}>EN</a>
       </nav>
     </div>
   </div>

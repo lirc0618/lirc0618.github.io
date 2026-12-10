@@ -426,9 +426,10 @@ a:hover { color: var(--accent-deep); }
 .publications-section .section-body li h3 a:hover { color: var(--accent); }
 .publications-section .section-body li p { margin: 0 0 10px; font-size: var(--fs-body-sm); line-height: 1.7; color: var(--ink-soft); }
 .publications-section .section-body li p:last-child { margin-bottom: 0; }
-.publications-section .section-body code {
+.publications-section .section-body code { margin: 0 6px 6px 0; }
+.publications-section .section-body code,
+.activity-label {
   display: inline-block;
-  margin: 0 6px 6px 0;
   padding: 3px 9px;
   border: 1px solid var(--accent-line);
   border-radius: 6px;
@@ -446,17 +447,74 @@ a:hover { color: var(--accent-deep); }
 .service-section .section-body p { font-size: var(--fs-body-sm); }
 .service-section .section-body strong { color: var(--ink); font-weight: 600; }
 
-/* Honors */
-.honors-section .section-body { max-width: none; }
-/* Homepage teaser: title plus a single entry link, full list lives on /honors/. */
-.honors-teaser {
+/* Academic activities */
+.activities-section .section-body { max-width: none; }
+.activities-section .activity-list { list-style: none; padding: 0; margin: 0; }
+.activity-list > li {
+  --activity-marker-y: .825em;
+  position: relative;
+  display: grid;
+  grid-template-columns: 19ch minmax(0, 1fr);
+  column-gap: 16px;
+  margin: 0;
+  padding: 0 0 24px 22px;
+  font-size: var(--fs-body-sm);
+  line-height: 1.65;
+}
+.activity-list > li:last-child { padding-bottom: 0; }
+.activity-list > li:not(:last-child)::before,
+.activity-list > li::after {
+  content: "";
+  position: absolute;
+  top: var(--activity-marker-y);
+  left: 4px;
+}
+.activity-list > li:not(:last-child)::before {
+  bottom: calc(-1 * var(--activity-marker-y));
+  width: 1px;
+  background: var(--line-strong);
+  transform: translateX(-50%);
+}
+.activity-list > li::after {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  transform: translate(-50%, -50%);
+}
+.activity-date {
+  color: var(--ink-soft);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.activity-details strong { color: var(--ink); font-weight: 600; }
+.activity-labels { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 5px; }
+.activity-label { line-height: 1.7; }
+.activity-photos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 12px;
+}
+.activity-photo {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 420px);
+  max-height: 320px;
+}
+.activity-photo:not(:only-child) { max-height: 240px; }
+
+/* Homepage links to standalone sections */
+.section-teaser {
   max-width: 60ch;
   margin: 0 0 18px;
   font-size: var(--fs-body);
   line-height: 1.75;
   color: var(--ink-soft);
 }
-.honors-more {
+.section-more {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -468,7 +526,10 @@ a:hover { color: var(--accent-deep); }
   padding-bottom: 2px;
   transition: color .2s ease, border-color .2s ease;
 }
-.honors-more:hover { color: var(--accent-deep); border-bottom-color: var(--accent); }
+.section-more:hover { color: var(--accent-deep); border-bottom-color: var(--accent); }
+
+/* Honors */
+.honors-section .section-body { max-width: none; }
 .honors-section .section-body > h3 {
   margin: 34px 0 16px !important;
   padding: 0 0 8px !important;
@@ -602,6 +663,11 @@ a:hover { color: var(--accent-deep); }
   .honors-section .section-body ul { columns: 1; }
 }
 @media (max-width: 640px) {
+  .activity-list > li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .activity-photo { max-height: 280px; }
   /* Scale the whole type system down one step; selectors keep their token. */
   :root {
     --fs-body: 15px;

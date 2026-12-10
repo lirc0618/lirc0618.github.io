@@ -26,6 +26,10 @@
 
 两种语言的期刊和会议顺序分别按用户确认的列表维护。每个分组以稳定的条目 ID 为键保存共用名称和链接；`order.en`、`order.zh-CN` 的对应分组填写完整的有序 ID 列表，模板按 `page.lang` 选择。新增条目必须同时更新两份顺序列表，检查每份列表恰好覆盖该组全部条目且没有重复 ID，避免遗漏或语言间链接漂移。
 
+## 学术活动分区维护更新（2026-12-10）
+
+双语首页在学术服务与荣誉之间展示“学术活动 / Academic Activities”简介和链接。完整活动时间轴位于英文 `/activities/` 与中文 `/zh/activities/`。论坛等活动集中维护在 `_data/activities.yml`，活动页共用 `_includes/academic-activities.html`，按开始日期倒序展示。日期区间两种语言共用，活动名称、学院或参与角色、地点分别维护中英文。有学院时用 `school` 显示标签，会议报告等活动可用 `role`。地点用 `location.en` 和 `location.zh-CN`，显示在学院或角色旁边。标签沿用论文栏会议名称的样式。邀请函和照片统一放在 `assets/activities/`，例如 `sdu-2026-invitation.pdf` 和 `pricai-2026-photo.jpg`。填写 `invitation` 后，活动标题链接到邀请函 PDF 或图片，图片邀请函的链接加 `?view=full` 以便在新标签页放大查看。现场照片按 `photos` 列表的顺序直接显示，每张使用 `src` 指定路径，`alt` 提供双语替代文本。填入按显示方向的 `width`、`height` 可在照片加载前预留空间。多张照片保留各自比例，在可用宽度内并排，空间不足时换行。更新后检查双语首页的 `#activities` 入口、活动页的排序及附件显示，并核对首页和活动页各自的语言切换。
+
 ## 论文新闻维护更新（2026-12-07）
 
 海报录用放入首页 Posters / 会议海报分组，在 `_data/publications.yml` 中使用 `type: poster`。PDF 放入 `assets/poster/`，下载入口统一显示 POSTER / 海报。
@@ -36,7 +40,7 @@
 
 ## 首页改版维护更新（2026-11-05）
 
-首页改为编辑式视觉：Newsreader 衬线标题、Inter 正文、暖白底与深青色强调色；标题样式与分区编号统一在 `assets/css/academic.css`，字体文件在 `assets/fonts/`，由 `_includes/head.html` 预加载。`_includes/home-hero.html` 渲染首屏（姓名、研究简介、联系方式按钮、头像），`_includes/home-sidebar.html` 渲染左侧研究方向与联系方式；两者只在 `page.homepage` 时引入。六个分区标题在 `_data/locales.yml`（`about`、`news`、`publications`、`service`、`honors_title`、`education_title`），`_includes/academic-home.html` 负责编号与容器，不要在各 include 里重复写 H1/H2。
+首页改为编辑式视觉：Newsreader 衬线标题、Inter 正文、暖白底与深青色强调色；标题样式与分区编号统一在 `assets/css/academic.css`，字体文件在 `assets/fonts/`，由 `_includes/head.html` 预加载。`_includes/home-hero.html` 渲染首屏（姓名、研究简介、联系方式按钮、头像），`_includes/home-sidebar.html` 渲染左侧研究方向与联系方式；两者只在 `page.homepage` 时引入。七个分区标题在 `_data/locales.yml`（`about`、`news`、`publications`、`service`、`activities`、`honors_title`、`education_title`），`_includes/academic-home.html` 提供分区顺序和容器。
 
 首页荣誉栏链接到英文 `_pages/honors.md` 和中文 `_pages/zh/honors.md`。荣誉按类别分组，新增条目时同步两份，原文未确认的年月以“待补 / month TBD”标注。`_pages/includes/` 是局部模板，已在 `_config.yml` 的 `exclude` 中排除；修改后用真实 Jekyll 构建核对受影响的双语页面和资源。
 
