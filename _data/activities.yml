@@ -74,6 +74,22 @@
         en: "Wearing a guest badge in front of the Qilu Youth Forum backdrop"
         zh-CN: "佩戴嘉宾证在齐鲁青年论坛背景板前留影"
 
+- start: "2026-09-05"
+  end: "2026-09-06"
+  title:
+    en: "The 15th China Intelligence Industry Summit (2026)"
+    zh-CN: "2026第十五届中国智能产业高峰论坛"
+  location:
+    en: "Shenzhen"
+    zh-CN: "深圳"
+  photos:
+    - src: /assets/activities/ciis-2026-shenzhen-photo.jpg
+      width: 768
+      height: 1024
+      alt:
+        en: "Standing in front of the AI Security Technology Forum backdrop at the summit"
+        zh-CN: "在中国智能产业高峰论坛的人工智能安全技术专题论坛背景板前留影"
+
 - start: "2026-07-13"
   end: "2026-07-14"
   title:
@@ -89,3 +105,25 @@
       alt:
         en: "Standing beside a humanoid robot in front of the PANDA 2026 backdrop"
         zh-CN: "在 PANDA 2026 会场背景板前与人形机器人合影"
+
+- start: "2023-12-13"
+  end: "2023-12-15"
+  title:
+    en: "Asian Hardware Oriented Security and Trust Symposium (AsianHOST 2023)"
+    zh-CN: "第八届亚洲硬件安全与信任研讨会（AsianHOST 2023）"
+  location:
+    en: "Tianjin"
+    zh-CN: "天津"
+  photos:
+    - src: /assets/activities/asianhost-2023-presentation.jpg
+      width: 4032
+      height: 2268
+      alt:
+        en: "Presenting the paper on unclonable labels at AsianHOST 2023"
+        zh-CN: "在 AsianHOST 2023 会场作不可克隆标签论文报告"
+    - src: /assets/activities/asianhost-2023-group.jpg
+      width: 4032
+      height: 3024
+      alt:
+        en: "Group photo in front of the AsianHOST 2023 reception desk backdrop"
+        zh-CN: "在 AsianHOST 2023 签到处背景板前合影"
