@@ -73,3 +73,19 @@
       alt:
         en: "Wearing a guest badge in front of the Qilu Youth Forum backdrop"
         zh-CN: "佩戴嘉宾证在齐鲁青年论坛背景板前留影"
+
+- start: "2026-07-13"
+  end: "2026-07-14"
+  title:
+    en: "The 9th Workshop on Physical Attacks and Design Attestation (PANDA 2026)"
+    zh-CN: "第九届物理攻击与安全评测技术研讨会（PANDA 2026）"
+  location:
+    en: "Shenzhen"
+    zh-CN: "深圳"
+  photos:
+    - src: /assets/activities/panda-2026-shenzhen-photo.jpg
+      width: 900
+      height: 1200
+      alt:
+        en: "Standing beside a humanoid robot in front of the PANDA 2026 backdrop"
+        zh-CN: "在 PANDA 2026 会场背景板前与人形机器人合影"
