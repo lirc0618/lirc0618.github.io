@@ -447,7 +447,7 @@ a:hover { color: var(--accent-deep); }
 .service-section .section-body p { font-size: var(--fs-body-sm); }
 .service-section .section-body strong { color: var(--ink); font-weight: 600; }
 
-/* Academic activities */
+/* Activities */
 .activities-section .section-body { max-width: none; }
 .activities-section .activity-list { list-style: none; padding: 0; margin: 0; }
 .activity-list > li {
@@ -491,10 +491,11 @@ a:hover { color: var(--accent-deep); }
 .activity-labels { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 5px; }
 .activity-label { line-height: 1.7; }
 .activity-photos {
+  --activity-photo-gap: 12px;
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
-  gap: 12px;
+  gap: var(--activity-photo-gap);
   margin-top: 12px;
 }
 .activity-photo {
@@ -505,6 +506,11 @@ a:hover { color: var(--accent-deep); }
   max-height: 320px;
 }
 .activity-photo:not(:only-child) { max-height: 240px; }
+@media (width > 640px) {
+  .activity-photo:not(:only-child) {
+    max-width: min(420px, calc((100% - var(--activity-photo-gap)) / 2));
+  }
+}
 
 /* Homepage links to standalone sections */
 .section-teaser {
@@ -667,6 +673,7 @@ a:hover { color: var(--accent-deep); }
     grid-template-columns: minmax(0, 1fr);
     gap: 4px;
   }
+  .activity-photos { flex-direction: column; }
   .activity-photo { max-height: 280px; }
   /* Scale the whole type system down one step; selectors keep their token. */
   :root {

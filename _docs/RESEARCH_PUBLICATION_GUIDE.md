@@ -28,7 +28,7 @@
 
 ## 学术活动分区维护更新（2026-12-10）
 
-双语首页在学术服务与荣誉之间展示“学术活动 / Academic Activities”简介和链接。完整活动时间轴位于英文 `/activities/` 与中文 `/zh/activities/`。论坛等活动集中维护在 `_data/activities.yml`，活动页共用 `_includes/academic-activities.html`，按开始日期倒序展示。日期区间两种语言共用，活动名称、学院或参与角色、地点分别维护中英文。有学院时用 `school` 显示标签，会议报告等活动可用 `role`。地点用 `location.en` 和 `location.zh-CN`，显示在学院或角色旁边。标签沿用论文栏会议名称的样式。邀请函和照片统一放在 `assets/activities/`，例如 `sdu-2026-invitation.pdf` 和 `pricai-2026-photo.jpg`。填写 `invitation` 后，活动标题链接到邀请函 PDF 或图片，图片邀请函的链接加 `?view=full` 以便在新标签页放大查看。现场照片按 `photos` 列表的顺序直接显示，每张使用 `src` 指定路径，`alt` 提供双语替代文本。填入按显示方向的 `width`、`height` 可在照片加载前预留空间。多张照片保留各自比例，在可用宽度内并排，空间不足时换行。更新后检查双语首页的 `#activities` 入口、活动页的排序及附件显示，并核对首页和活动页各自的语言切换。
+双语首页在学术服务与荣誉之间展示“学术活动 / Activities”简介和链接。完整活动时间轴位于英文 `/activities/` 与中文 `/zh/activities/`。论坛等活动集中维护在 `_data/activities.yml`，活动页共用 `_includes/academic-activities.html`，按开始日期倒序展示。日期区间两种语言共用，活动名称、学院或参与角色、地点分别维护中英文。有学院时用 `school` 显示标签，会议报告等活动可用 `role`。地点用 `location.en` 和 `location.zh-CN`，显示在学院或角色旁边。标签沿用论文栏会议名称的样式。邀请函和照片统一放在 `assets/activities/`，例如 `sdu-2026-invitation.pdf` 和 `pricai-2026-photo.jpg`。填写 `invitation` 后，活动标题链接到邀请函 PDF 或图片，图片邀请函的链接加 `?view=full` 以便在新标签页放大查看。现场照片按 `photos` 列表的顺序直接显示，每张使用 `src` 指定路径，`alt` 提供双语替代文本。填入按显示方向的 `width`、`height` 可在照片加载前预留空间。多张照片保留各自比例。宽屏每行最多两张，超过 640 px 时图片会随内容栏缩小，640 px 及以下依序单列显示。更新后检查双语首页的 `#activities` 入口、活动页的排序及附件显示，并核对首页和活动页各自的语言切换。
 
 ## 论文新闻维护更新（2026-12-07）
 
