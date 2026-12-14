@@ -12,6 +12,31 @@
   # Open the full image in its own tab so the invitation text can be zoomed.
   invitation: /assets/activities/hfut-2026-invitation.jpg?view=full
 
+- start: "2026-12-12"
+  end: "2026-12-13"
+  title:
+    en: "The 6th International Conference on Complex Systems Reliability Science and Engineering (CSRSE 2026)"
+    zh-CN: "第六届复杂系统可靠性科学与工程国际会议（CSRSE 2026）"
+  role:
+    en: "FreshRFID Oral Presentation"
+    zh-CN: "FreshRFID 口头报告"
+  location:
+    en: "Hangzhou"
+    zh-CN: "杭州"
+  photos:
+    - src: /assets/activities/csrse-2026-presentation.jpg
+      width: 1600
+      height: 1200
+      alt:
+        en: "Presenting FreshRFID at the lectern with the title slide on screen"
+        zh-CN: "在讲台前作 FreshRFID 口头报告，屏幕上显示报告标题页"
+    - src: /assets/activities/csrse-2026-backdrop.jpg
+      width: 1200
+      height: 1600
+      alt:
+        en: "Wearing a guest badge in front of the CSRSE 2026 conference backdrop"
+        zh-CN: "佩戴嘉宾证在 CSRSE 2026 会议背景板前留影"
+
 - start: "2026-11-26"
   end: "2026-11-27"
   title:
