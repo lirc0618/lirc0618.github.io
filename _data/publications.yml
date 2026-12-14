@@ -45,15 +45,15 @@
       An instruction skip can silently corrupt the output of an INT8 convolution.
       Q-OpCert protects the CMSIS-NN kernel by checking the multiply–accumulate
       results with channel checksums, checking requantization with an independent
-      calculation, and verifying the output writeback and its destination. Across
-      1,971 enumerated instruction sites in three Cortex-M33 convolution
-      configurations, none of the 229,525 recorded static instruction-skip trials
-      produced an accepted output more than two least-significant-bit units away
-      from the fault-free result.
+      calculation, and verifying the output writeback and its destination.
+      Tests covered 657 static instruction sites in each of three Cortex-M33
+      convolution configurations. Of 229,525 recorded trials, 144,286 produced
+      accepted outputs. The largest absolute error observed among them was
+      one least significant bit (LSB).
     zh-CN: >-
-      在微控制器上运行 INT8 卷积时，指令跳过可能在不触发异常的情况下改变输出。Q-OpCert 为 CMSIS-NN 卷积内核加入通道校验和与独立的重定量化检查，分别核验乘加累积与重定量化结果，并检查输出是否写入预期地址。在三种 Cortex-M33 卷积配置中，研究枚举了 1,971 个指令位置，记录了 229,525 次静态指令跳过试验，没有一次接受误差超过两个量化刻度（LSB）的输出。
+      在微控制器上运行 INT8 卷积时，指令跳过可能在不触发异常的情况下改变输出。Q-OpCert 用通道校验和与独立的重定量化计算核验 CMSIS-NN 卷积结果，并检查输出是否写入预期地址。我们在三种 Cortex-M33 卷积配置下各枚举 657 个静态指令位置，记录了 229,525 次试验。系统接受了其中 144,286 次的输出，实测最大绝对误差为一个量化刻度（LSB）。
   research: /research/q-opcert/
-  pdf: /assets/pdf/Q-OpCert_Bounded-Error%20Output%20Integrity%20against%20Instruction%20Skips%20in%20INT8%20CMSIS-NN%20Convolution.pdf?v=20261207
+  pdf: /assets/pdf/Q-OpCert_Bounded-Error%20Output%20Integrity%20against%20Instruction%20Skips%20in%20INT8%20CMSIS-NN%20Convolution.pdf?v=20261214
 
 - title: "EMPUF: A Leakage-Controlled Pre-Fabrication Benchmark for PCB Spectral Fingerprints"
   type: conference
@@ -123,15 +123,18 @@
       decide what to upload when bandwidth is limited. FreshRFID packages reads
       into timestamped evidence summaries and evaluates upload rules under common
       byte budgets. On the floor-sensing dataset, at a 2 s window and a 75% byte cap,
-      the Entropy policy reduced time-integrated synchronization error by 36.3%
-      and traffic by 23.9% compared with ChangeOnly. On the library inventory
-      traces, missed observations limited freshness even with immediate, unlimited
+      the Entropy policy reduced the time-weighted discrepancy between cloud
+      and edge state distributions by 36.3% and traffic by 23.9% compared with
+      ChangeOnly. The fraction of time the cloud reported an incorrect or
+      unknown location fell from 46.63% to 46.49%. On the library inventory
+      traces, sparse observations limited freshness even with immediate, unlimited
       uploads. The study also quantifies the cost of retaining state changes during
       outage recovery.
     zh-CN: >-
-      RFID 数字孪生需要知道对象上次何时被读到，并在带宽有限时决定哪些观测值得上传。FreshRFID 将读数整理为带时间的证据摘要，在同一字节预算下比较上传策略。地板感知实验中，采用 2 秒窗口和 75% 字节上限时，熵触发策略较 ChangeOnly 降低 36.3% 的时间累计同步误差，并少传 23.9% 的字节。图书盘点轨迹中，即时全量上传仍受观测频率限制。工作也量化了断连恢复时保留状态变化所需的传输代价。
+      RFID 数字孪生需要知道对象上次何时被读到，并在带宽有限时决定哪些观测值得上传。FreshRFID 将读数整理为带时间的证据摘要，在同一字节预算下比较上传策略。地板感知实验采用 2 秒窗口和 75% 字节上限时，Entropy 相比 ChangeOnly 将云端与边缘端状态分布的时间加权误差降低了 36.3%，传输字节数减少了 23.9%。云端区域判断错误或未知的时间占比从 46.63% 降至 46.49%。图书盘点中的观测间隔仍限制着数据时效。我们还量化了断连恢复时保留状态变化所需的传输代价。
   research: /research/freshrfid/
-  pdf: /assets/pdf/FreshRFID_%20Evidence-Aware%20Synchronization%20and%20Recovery%20for%20RFID%20Digital%20Twins.pdf?v=20261207
+  pdf: /assets/pdf/FreshRFID_%20Evidence-Aware%20Synchronization%20and%20Recovery%20for%20RFID%20Digital%20Twins.pdf?v=20261214
+  slide: /assets/slides/FreshRFID_%20Evidence-Aware%20Synchronization%20and%20Recovery%20for%20RFID%20Digital%20Twins.pdf
 
 - title: Inferring Transition Conditions from Scan Traces of One-Hot Controllers
   type: conference
