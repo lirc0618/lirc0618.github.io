@@ -23,6 +23,7 @@ en:
   activities_intro: Conference presentations, young scholar forums, and event photos.
   activities_more: View all activities
   activity_invitation: Invitation Letter
+  activity_slides: Presentation slides (PDF, opens in a new tab)
   journal_reviewer: Journal Peer Reviewer
   conference_reviewer: Conference Peer Reviewer
   workshop_reviewer: Workshop Peer Reviewer
@@ -32,7 +33,7 @@ en:
   slides: Slides
   about: About Me
   honors_title: Honors & Awards
-  honors_intro: Selected honors include the National Scholarship and software copyrights.
+  honors_intro: Selected honors include the Bambu Lab Scholarship, the National Scholarship, and software copyrights.
   honors_more: View all honors
   education_title: Education
   interests_label: Research Interests
@@ -73,6 +74,7 @@ zh-CN:
   activities_intro: 学术会议、青年学者论坛与现场照片。
   activities_more: 查看全部学术活动
   activity_invitation: 邀请函
+  activity_slides: 汇报幻灯片（PDF，在新标签页打开）
   journal_reviewer: Journal Peer Reviewer
   conference_reviewer: Conference Peer Reviewer
   workshop_reviewer: Workshop Peer Reviewer
@@ -82,7 +84,7 @@ zh-CN:
   slides: 幻灯片
   about: 关于我
   honors_title: 荣誉与奖励
-  honors_intro: 代表性荣誉包括国家奖学金、软件著作权等。
+  honors_intro: 代表性荣誉包括拓竹奖学金、国家奖学金和软件著作权等。
   honors_more: 查看全部荣誉
   education_title: 教育经历
   interests_label: 研究方向

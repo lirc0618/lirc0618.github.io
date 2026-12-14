@@ -10,7 +10,7 @@
 - `_pages/includes/intro.md`、`_pages/includes/zh/intro.md`：英文、中文个人介绍。
 - `_data/news.yml`：共用新闻日期与中英文文案，分别以 “Our work” 和“我们的工作”起句。按实际状态使用接收或正式发表措辞，日期取相应事件的月份。会议和期刊名称链接到对应官网，正式英文题名可链接到经核实的论文页或会议程序中的对应条目。
 - `_data/service.yml`：共用期刊、会议和研讨会审稿经历，分别放在 `journals`、`conferences`、`workshops` 中，以稳定的条目 ID 为键，每项填写 `name`（全称及括号缩写，会议和研讨会不带年份）和 `url`（官网链接）。`order.en`、`order.zh-CN` 分别用 ID 列表维护两种语言的显示顺序；新增条目时须加入两份顺序列表。`_pages/includes/service.md` 将三类经历渲染为独立段落，两版统一使用 Journal / Conference / Workshop Peer Reviewer 标签（在 `_data/locales.yml` 维护），名称链接在新标签页打开，条目之间用英文逗号加空格分隔。段落使用栏目可用宽度自然换行，分区位于论文之后，双语导航与语言切换均支持 `#service`。
-- `_data/activities.yml` 维护中英文活动页（`/activities/`、`/zh/activities/`）的学术活动。填写 `start` 和可选的 `end`（带引号的 `YYYY-MM-DD`），以及 `title.en`、`title.zh-CN`。活动按开始日期从新到旧排序，学院 `school` 或参与角色 `role` 与地点 `location` 在标题下方显示为双语标签。所有材料直接放在 `assets/activities/`，用学校或会议简称、年份和材料类型命名。邀请函路径填入 `invitation`，点击活动标题可在新标签页打开。现场照片填入 `photos` 列表，每张填写 `src`、按显示方向的 `width` 和 `height`，以及双语 `alt`。
+- `_data/activities.yml` 维护中英文活动页（`/activities/`、`/zh/activities/`）的学术活动。填写 `start` 和可选的 `end`（带引号的 `YYYY-MM-DD`），以及 `title.en`、`title.zh-CN`。活动按开始日期从新到旧排序，学院 `school` 或参与角色 `role` 与地点 `location` 在标题下方显示为双语标签。所有材料直接放在 `assets/activities/`，用学校或会议简称、年份和材料类型命名。邀请函路径填入 `invitation`，点击活动标题可在新标签页打开。可选的 `slides` 填写汇报 PDF 路径（如 `/assets/activities/sdu-2026-slides.pdf`），地点后显示可在新标签页打开的 `PPT` 标签。现场照片填入 `photos` 列表，每张填写 `src`、按显示方向的 `width` 和 `height`，以及双语 `alt`。
 - `_data/publications.yml`：共用论文题名、作者、发表信息、PDF 和解读路径，以及中英文短简介与标签。解读页可通过 `citation` 和 `doi` 读取已核实的卷号、页码与 DOI。期刊的 JCR 分区和影响因子按同版 JCR 核对；英文会议标签可补充已核实的 ICORE 评级及榜单年份。
 - `_pages/research/`：独立中文解读，使用固定的 `/research/<slug>/` 链接。
 - `assets/pdf/`：论文全文 PDF。

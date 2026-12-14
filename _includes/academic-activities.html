@@ -31,10 +31,15 @@
                 {{ title | escape }}
               {%- endif -%}
             </strong>
-            {% if label or location %}
+            {% if label or location or activity.slides %}
               <div class="activity-labels">
                 {% if label %}<span class="activity-label">{{ label | escape }}</span>{% endif %}
                 {% if location %}<span class="activity-label">{{ location | escape }}</span>{% endif %}
+                {% if activity.slides %}
+                  <a class="activity-label" href="{{ activity.slides | relative_url | escape }}" target="_blank" rel="noopener"
+                     aria-label="PPT · {{ title | escape }} · {{ locale.activity_slides | escape }}"
+                     title="{{ locale.activity_slides | escape }}">PPT</a>
+                {% endif %}
               </div>
             {% endif %}
             {% if activity.photos and activity.photos.size > 0 %}

@@ -490,6 +490,9 @@ a:hover { color: var(--accent-deep); }
 .activity-details strong { color: var(--ink); font-weight: 600; }
 .activity-labels { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 5px; }
 .activity-label { line-height: 1.7; }
+.activity-labels a.activity-label { text-decoration: underline; text-underline-offset: .18em; }
+.activity-labels a.activity-label:hover,
+.activity-labels a.activity-label:focus-visible { background: var(--accent-deep); color: #fff; }
 .activity-photos {
   --activity-photo-gap: 12px;
   display: flex;

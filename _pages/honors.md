@@ -36,6 +36,7 @@ author_profile: false
 
 ### Scholarships
 
+- *2026.12* **Bambu Lab Scholarship** — Harbin Institute of Technology
 - *2021–2025* **Academic Scholarship** — five consecutive academic years, Harbin Institute of Technology
 - *2020.12* **Highpower Technology Scholarship** — Jiangxi University of Science and Technology
 - *2020.10* **National Scholarship for Undergraduate Students** — Academic Year 2018–2019, Ministry of Education of the People's Republic of China
