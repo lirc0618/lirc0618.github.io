@@ -146,6 +146,20 @@
   badges:
     en: ["EI"]
     zh-CN: ["EI"]
+  summary:
+    en: >-
+      A controller can take a valid transition one clock too early. We infer
+      when each transition is allowed by pairing pre-update signals with the
+      next state and fitting all exits from a state jointly. In a six-register
+      simulation, scan traces alone revealed the one-hot state bits, counter
+      and flag. In a separate simulation study of 14 OpenCores controllers
+      with the current state and three to five selected signal bits supplied,
+      joint fitting eliminated all 39 overlaps between independently fitted
+      rules and correctly predicted the destination of 94.1% of 15,203 state changes.
+    zh-CN: >-
+      控制器即使沿着状态图中允许的路径跳转，也可能早了一拍。我们将更新前的信号与下一拍的状态配对，联合推断同一状态各条出边的触发条件。在六寄存器仿真中，单凭扫描轨迹即可识别独热状态位、计数器和标志位。另在 14 个 OpenCores 控制器的仿真中，给定当前状态和 3 至 5 个选定信号位后，联合拟合消除了独立拟合产生的 39 处规则重叠，并在 15,203 次状态变化中正确预测了 94.1% 的去向。
+  research: /research/one-hot-controllers/
+  pdf: /assets/pdf/Inferring%20Transition%20Conditions%20from%20Scan%20Traces%20of%20One-Hot%20Controllers.pdf
 
 - title: How Model Transformations Affect Fingerprints in Transformer Key–Value Caches
   type: conference
