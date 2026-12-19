@@ -11,6 +11,14 @@
     zh-CN: "合肥"
   # Open the full image in its own tab so the invitation text can be zoomed.
   invitation: /assets/activities/hfut-2026-invitation.jpg?view=full
+  slides: /assets/activities/hfut-2026-slides.pdf
+  photos:
+    - src: /assets/activities/hfut-2026-photo.jpg
+      width: 3024
+      height: 4032
+      alt:
+        en: "Renchao Li in the snow by the red welcome sign for the 2026 International Young Scholars Forum at HFUT"
+        zh-CN: "李仁超在合肥工业大学国际青年学者论坛的红色欢迎牌前冒雪留影"
 
 - start: "2026-12-12"
   end: "2026-12-13"
